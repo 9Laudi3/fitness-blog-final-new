@@ -1,0 +1,5 @@
+fitness-blog-final/
+├─ client/      (React + Tailwind Frontend)
+├─ server/      (Node.js Backend)
+├─ data/        (planData.json, adminStats.json, userProfiles.json)
+└─ README.md
